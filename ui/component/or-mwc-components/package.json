@@ -39,7 +39,7 @@
     "@material/floating-label": "^9.0.0",
     "@material/form-field": "^9.0.0",
     "@material/icon-button": "^9.0.0",
-    "@material/line-ripple": "^9.0.0",
+    "@material/line-ripple": "^14.0.0",
     "@material/list": "^9.0.0",
     "@material/menu": "^9.0.0",
     "@material/menu-surface": "^9.0.0",
