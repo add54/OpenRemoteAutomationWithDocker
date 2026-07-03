@@ -1022,6 +1022,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@material/base@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@material/base@npm:14.0.0"
+  dependencies:
+    tslib: "npm:^2.1.0"
+  checksum: 10c0/4576b1d32c8c9c1e71c50b1b39f70e42ef9ca87884a9f4450a982ad272a619df4c35dde3993f1d9ca7a54219ac8eec95570a9005b40abb1ae70eaa8cf84f3dcf
+  languageName: node
+  linkType: hard
+
 "@material/base@npm:^9.0.0":
   version: 9.0.0
   resolution: "@material/base@npm:9.0.0"
@@ -2165,7 +2174,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@openremote/or-mwc-components@workspace:ui/component/or-mwc-components"
   dependencies:
-    "@material/base": "npm:^9.0.0"
+    "@material/base": "npm:^14.0.0"
     "@material/button": "npm:^9.0.0"
     "@material/checkbox": "npm:^9.0.0"
     "@material/data-table": "npm:^9.0.0"
@@ -11643,7 +11652,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:^2.0.0, tslib@npm:^2.0.1, tslib@npm:^2.8.0":
+"tslib@npm:^2.0.0, tslib@npm:^2.0.1, tslib@npm:^2.1.0, tslib@npm:^2.8.0":
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: 10c0/9c4759110a19c53f992d9aae23aac5ced636e99887b51b9e61def52611732872ff7668757d4e4c61f19691e36f4da981cd9485e869b4a7408d689f6bf1f14e62

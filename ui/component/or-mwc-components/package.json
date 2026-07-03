@@ -29,7 +29,7 @@
   "repository": "https://github.com/openremote/openremote",
   "license": "AGPL-3.0-or-later",
   "dependencies": {
-    "@material/base": "^9.0.0",
+    "@material/base": "^14.0.0",
     "@material/button": "^9.0.0",
     "@material/checkbox": "^9.0.0",
     "@material/data-table": "^9.0.0",
