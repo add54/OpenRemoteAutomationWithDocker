@@ -21,8 +21,10 @@
 
 @media lumo_components_dialog-overlay-internal {
     :host::part(overlay) {
-        max-width: 600px;
         width: 100%;
+    }
+    :host(:not([has-footer])) [part="content"] {
+      padding: 0 var(--lumo-space-l) var(--lumo-space-l) !important;
     }
 }
 
