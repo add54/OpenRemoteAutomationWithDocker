@@ -1013,12 +1013,30 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@material/animation@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@material/animation@npm:14.0.0"
+  dependencies:
+    tslib: "npm:^2.1.0"
+  checksum: 10c0/6facd710b6103064a5eaa0caac3f8d2e7696a58ccdf66a8d560ce742b9bdfd12de3aa927964a97e8b3d156ddf0dee3ee1b9addc7b0006fe133f2ef8864e9e864
+  languageName: node
+  linkType: hard
+
 "@material/animation@npm:^9.0.0":
   version: 9.0.0
   resolution: "@material/animation@npm:9.0.0"
   dependencies:
     tslib: "npm:^1.9.3"
   checksum: 10c0/025b8e959377ce0b93b4effde40458848db0b625a803324f6dd9f985081b5d7efd01feba2cb49a291b59a9c8a2675129c258f26835c4b673657ae80d5a9d4a97
+  languageName: node
+  linkType: hard
+
+"@material/base@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@material/base@npm:14.0.0"
+  dependencies:
+    tslib: "npm:^2.1.0"
+  checksum: 10c0/4576b1d32c8c9c1e71c50b1b39f70e42ef9ca87884a9f4450a982ad272a619df4c35dde3993f1d9ca7a54219ac8eec95570a9005b40abb1ae70eaa8cf84f3dcf
   languageName: node
   linkType: hard
 
@@ -1119,6 +1137,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@material/dom@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@material/dom@npm:14.0.0"
+  dependencies:
+    "@material/feature-targeting": "npm:^14.0.0"
+    tslib: "npm:^2.1.0"
+  checksum: 10c0/b2ff727e92916501cf92cdecf072c19359adcfd25ca4addb55f61a01353ee7c21918aab4ea2506cd5578777d2906c77c200e5730769456a7c1c0a4b0d378a38f
+  languageName: node
+  linkType: hard
+
 "@material/dom@npm:^9.0.0":
   version: 9.0.0
   resolution: "@material/dom@npm:9.0.0"
@@ -1176,6 +1204,15 @@ __metadata:
     "@material/touch-target": "npm:^9.0.0"
     "@material/typography": "npm:^9.0.0"
   checksum: 10c0/cc38e7c77abf07b93fe449b2597f66d36669aa9bdf1268d0b49af283dea1663b5c727b1c7b77f1834fd2e5c9602df8cf9881ff3348f6e866d62cc5f6c2c951de
+  languageName: node
+  linkType: hard
+
+"@material/feature-targeting@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@material/feature-targeting@npm:14.0.0"
+  dependencies:
+    tslib: "npm:^2.1.0"
+  checksum: 10c0/ed95fc68af51b10e1597f74d19c02b17b9c271e5ff74b6cace768c1ffbb5678f2e99918821ebcfd4481ad3538dc5e5e9d3428a6339815e856be05af245f781e0
   languageName: node
   linkType: hard
 
@@ -1352,6 +1389,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@material/ripple@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@material/ripple@npm:14.0.0"
+  dependencies:
+    "@material/animation": "npm:^14.0.0"
+    "@material/base": "npm:^14.0.0"
+    "@material/dom": "npm:^14.0.0"
+    "@material/feature-targeting": "npm:^14.0.0"
+    "@material/rtl": "npm:^14.0.0"
+    "@material/theme": "npm:^14.0.0"
+    tslib: "npm:^2.1.0"
+  checksum: 10c0/8074b8f0fbf73aac138cec7084bc76a59902a7b48e65c9fe2dcfa572564ceda720f4655f238ed0148c0c9f29004dd5256ebe634834fe64534527501a8a5327c7
+  languageName: node
+  linkType: hard
+
 "@material/ripple@npm:^9.0.0":
   version: 9.0.0
   resolution: "@material/ripple@npm:9.0.0"
@@ -1363,6 +1415,16 @@ __metadata:
     "@material/theme": "npm:^9.0.0"
     tslib: "npm:^1.9.3"
   checksum: 10c0/2e1a17f40efa4c4f25cc709ebbb63934405ec5abdfa03343cb04895fe743617e53fbfe883e46fed90f9f87febbfe5c555535fc10e54987fde413067a2c96eee1
+  languageName: node
+  linkType: hard
+
+"@material/rtl@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@material/rtl@npm:14.0.0"
+  dependencies:
+    "@material/theme": "npm:^14.0.0"
+    tslib: "npm:^2.1.0"
+  checksum: 10c0/320bb5e9deb1134b197eeef01edfb15cb91401ce30cc32def8451c328bf416ca0f5fd68e444494563ef65075d604940b5213d136222f02b9bb32c33eb93ab74f
   languageName: node
   linkType: hard
 
@@ -1545,6 +1607,16 @@ __metadata:
     "@material/typography": "npm:^9.0.0"
     tslib: "npm:^1.9.3"
   checksum: 10c0/f4744527f657d8dcd2483c3564faee29f036fd76f565db381c09efd2c28996766c3b0f7f0f9fedd053c46f40d555811834da1a0cf17612e5e43057849bc885ac
+  languageName: node
+  linkType: hard
+
+"@material/theme@npm:^14.0.0":
+  version: 14.0.0
+  resolution: "@material/theme@npm:14.0.0"
+  dependencies:
+    "@material/feature-targeting": "npm:^14.0.0"
+    tslib: "npm:^2.1.0"
+  checksum: 10c0/6a94d6e80fd268b28b8a04cd43ae23771fd6c16af5bdee3ee08fd01f8d4e17d3475861d6027b56adfa68b0fe55da091a763f30c5024a99efd4c1cf161366419b
   languageName: node
   linkType: hard
 
@@ -2180,7 +2252,7 @@ __metadata:
     "@material/menu": "npm:^9.0.0"
     "@material/menu-surface": "npm:^9.0.0"
     "@material/radio": "npm:^9.0.0"
-    "@material/ripple": "npm:^9.0.0"
+    "@material/ripple": "npm:^14.0.0"
     "@material/select": "npm:^9.0.0"
     "@material/slider": "npm:^9.0.0"
     "@material/snackbar": "npm:^9.0.0"
@@ -11643,7 +11715,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:^2.0.0, tslib@npm:^2.0.1, tslib@npm:^2.8.0":
+"tslib@npm:^2.0.0, tslib@npm:^2.0.1, tslib@npm:^2.1.0, tslib@npm:^2.8.0":
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: 10c0/9c4759110a19c53f992d9aae23aac5ced636e99887b51b9e61def52611732872ff7668757d4e4c61f19691e36f4da981cd9485e869b4a7408d689f6bf1f14e62
